@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffe6f0;
+  color: #000;
+  line-height: 1.6;
+  transition: 0.3s;
+}
+
+header {
+  background: #ff4da6;
+  text-align: center;
+  padding: 20px;
+}
+
+header nav a {
+  margin: 0 15px;
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff4da6;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background: #ffb3d9;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background: #ffcce6;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+footer {
+  background: #ff4da6;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+.dark-mode header,
+.dark-mode footer {
+  background: #330033;
+  color: white;
+}
